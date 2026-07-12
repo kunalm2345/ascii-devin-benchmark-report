@@ -7,7 +7,6 @@ _We tested 5 sandbox provider to see which has the most agent-friendly SDKs, API
 To do this, we let a builder agent build a Devin clone with this spec:
 
 - A React web app where users can create and manage multiple agent sessions.
-- Users log in with GitHub OAuth, select one repository, and start an agent session by giving a prompt.
 - Each agent session runs in its own isolated sandbox, with the selected repo cloned and `gh` CLI authenticated inside it.
 - A Claude-compatible coding-agent loop runs inside the sandbox, acts on prompts, writes files, creates a fresh branch, and runs verification tests.
 - Users should be able to **stop** a session by stopping or pausing its sandbox, then **resume** it later from that stopped sandbox snapshot.
